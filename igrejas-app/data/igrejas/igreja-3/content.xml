@@ -1,0 +1,17 @@
+<igreja>
+    <nome>Igreja 3</nome>
+    <pastor>
+        <nome>Pastor Nome</nome>
+        <contato>pastor@igreja3.com</contato>
+    </pastor>
+    <lideres>
+        <lider>
+            <nome>Líder 1</nome>
+            <contato>lider1@igreja3.com</contato>
+        </lider>
+        <lider>
+            <nome>Líder 2</nome>
+            <contato>lider2@igreja3.com</contato>
+        </lider>
+    </lideres>
+</igreja>

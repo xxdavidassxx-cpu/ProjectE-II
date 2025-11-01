@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ============================================================================
+  ARQUIVO XML DE SETOR - ESTRUTURA E INSTRUÇÕES
+  ============================================================================
+  
+  PROPÓSITO:
+  Este arquivo XML armazena informações sobre um setor da igreja e suas
+  congregações. O JavaScript lê este arquivo e exibe as informações na página.
+  
+  ESTRUTURA PRINCIPAL:
+  <setor>
+    <descricao> → Descrição textual do setor (bairros atendidos, etc)
+    <igrejas>   → Lista de todas as igrejas deste setor
+      <igreja>  → Dados de cada igreja individual
+  
+  ============================================================================
+  COMO PREENCHER CADA <igreja>
+  ============================================================================
+  
+  Tags obrigatórias:
+  ------------------
+  <nomeBotao>  : Texto curto para o botão (ex: "Igreja Central")
+  <nome>       : Nome completo da igreja (ex: "Igreja Central - Templo Sede")
+  <imagem>     : Caminho ou URL da FOTO DA IGREJA
+                 Pode ser:
+                 - Caminho local: assets/images/setor1-igreja1.jpg
+                 - URL externa: https://exemplo.com/foto.jpg
+  <endereco>   : Endereço completo da igreja
+  <link>       : Link do Google Maps para localização
+  
+  Tag <lideranca>:
+  ----------------
+  Dentro desta tag você pode incluir QUALQUER líder da igreja.
+  O sistema reconhece automaticamente:
+  
+  PASTOR:
+    <Pastor>Nome do Pastor</Pastor>
+    <Contato_Pastor>email@exemplo.com OU +55 71 9999-9999</Contato_Pastor>
+    <Foto_Pastor>URL da foto do pastor</Foto_Pastor>
+    
+    IMPORTANTE: A foto do pastor é OPCIONAL e só funciona para o pastor.
+                Pode usar qualquer uma destas tags para a foto:
+                - <Foto_Pastor>
+                - <FotoPastor>
+                - <foto_pastor>
+                - <fotoPastor>
+  
+  OUTROS LÍDERES (seguem o mesmo padrão):
+    <Lider_Senhores>Nome</Lider_Senhores>
+    <Contato_Lider_Senhores>contato</Contato_Lider_Senhores>
+    
+    <Lider_Senhoras>Nome</Lider_Senhoras>
+    <Contato_Lider_Senhoras>contato</Contato_Lider_Senhoras>
+    
+    <Lider_Jovens>Nome</Lider_Jovens>
+    <Contato_Lider_Jovens>contato</Contato_Lider_Jovens>
+    
+    <Lider_Adolescentes>Nome</Lider_Adolescentes>
+    <Contato_Lider_Adolescentes>contato</Contato_Lider_Adolescentes>
+    
+    <Lider_Criancas>Nome</Lider_Criancas>
+    <Contato_Lider_Criancas>contato</Contato_Lider_Criancas>
+    
+    <Lider_AcaoSocial>Nome</Lider_AcaoSocial>
+    <Contato_Lider_AcaoSocial>contato</Contato_Lider_AcaoSocial>
+    
+    <Lider_Familia>Nome</Lider_Familia>
+    <Contato_Lider_Familia>contato</Contato_Lider_Familia>
+  
+  REGRAS IMPORTANTES:
+  -------------------
+  1. Só é exibido líder que tiver NOME preenchido
+  2. Contato é OPCIONAL (pode deixar vazio ou omitir a tag)
+  3. Contatos são convertidos automaticamente:
+     - Email (tem @) → vira link de email
+     - Telefone (só números) → vira link de ligação
+     - URL (começa com http) → mantém como está
+  4. Se não houver líderes, deixe <lideranca></lideranca> vazio
+  5. Acentuação deve ser UTF-8 correta (ã, é, ç, etc)
+  
+  ============================================================================
+  EXEMPLOS PRÁTICOS ABAIXO
+  ============================================================================
+-->
+
+<setor>
+  <!-- Descrição do setor: aparece no topo da lista de igrejas -->
+  <descricao>Setor 1: Bairros Alfa, Beta e Gama.</descricao>
+  
+  <igrejas>
+    <!-- =================================================================
+         EXEMPLO 1: Igreja completa com todos os líderes e foto do pastor
+         ================================================================= -->
+    <igreja>
+      <nomeBotao>Igreja Central</nomeBotao>
+      <nome>Igreja Central - Templo Sede</nome>
+      
+      <!-- FOTO DA IGREJA: aparece quando você clica na igreja -->
+      <imagem>assets/images/setor1-igreja1.jpg</imagem>
+      
+      <endereco>Rua Alfa, 100 - Centro</endereco>
+      <link>https://maps.google.com/?q=Rua+Alfa,+100</link>
+      
+      <lideranca>
+        <!-- Pastor com foto (URL real de exemplo) -->
+        <Pastor>Pr. João da Silva</Pastor>
+        <Contato_Pastor>joao.silva@iadcamacari.org</Contato_Pastor>
+        <Foto_Pastor>https://scontent.fssa8-1.fna.fbcdn.net/v/t39.30808-6/500360622_1175095267977527_3390345297722986555_n.jpg?_nc_cat=101&amp;ccb=1-7&amp;_nc_sid=6ee11a&amp;_nc_eui2=AeFMmB7Tax2k0YsOYVEIwxwmw7lzZPW73fLDuXNk9bvd8jVz8NkyZtHGhK5PUTFtLFkr5XkzdS3rtjNDy7nV2ENo&amp;_nc_ohc=dDOU5KTNwpsQ7kNvwEAVpv3&amp;_nc_oc=AdnXU3smcZJ8EO9fn0U8HXF-Kn64dpc-ORcXyzE0uDLvGmiZOZI4u9dl84fRHbEOnfI&amp;_nc_zt=23&amp;_nc_ht=scontent.fssa8-1.fna&amp;_nc_gid=HoX74uhXuTEV_k5-UUc4Pw&amp;oh=00_AffyvID9kM2nSDzsolO1m9tIt5Htco0XKelHOhReXlTkiA&amp;oe=690B3863</Foto_Pastor>
+
+        <!-- Líderes de departamentos -->
+        <Lider_Senhores>Ir. Carlos Pereira</Lider_Senhores>
+        <Contato_Lider_Senhores>+55 71 91234-0001</Contato_Lider_Senhores>
+
+        <Lider_Senhoras>Sra. Maria Oliveira</Lider_Senhoras>
+        <Contato_Lider_Senhoras>+55 71 91234-0002</Contato_Lider_Senhoras>
+
+        <Lider_Jovens>Ir. Felipe Costa</Lider_Jovens>
+        <!-- Exemplo de link do WhatsApp como contato -->
+        <Contato_Lider_Jovens>https://wa.me/5517191234003</Contato_Lider_Jovens>
+
+        <Lider_Adolescentes>Ir. Ana Souza</Lider_Adolescentes>
+        <Contato_Lider_Adolescentes>+55 71 91234-0004</Contato_Lider_Adolescentes>
+
+        <!-- Líder sem contato: só aparece o nome -->
+        <Lider_Criancas>Ir. Paula Santos</Lider_Criancas>
+        <Contato_Lider_Criancas></Contato_Lider_Criancas>
+
+        <!-- Coordenação com email institucional -->
+        <Lider_AcaoSocial>Coordenação Ação Social</Lider_AcaoSocial>
+        <Contato_Lider_AcaoSocial>acao.social@iadcamacari.org</Contato_Lider_AcaoSocial>
+
+        <Lider_Familia>Ir. Roberto Lima</Lider_Familia>
+        <Contato_Lider_Familia>+55 71 91234-0005</Contato_Lider_Familia>
+      </lideranca>
+    </igreja>
+
+    <!-- =================================================================
+         EXEMPLO 2: Igreja com poucos líderes e foto placeholder
+         ================================================================= -->
+    <igreja>
+      <nomeBotao>Igreja Esperança</nomeBotao>
+      <nome>Igreja Esperança - Bairro Beta</nome>
+      <imagem>assets/images/setor1-igreja2.jpg</imagem>
+      <endereco>Av. Beta, 200 - Esperança</endereco>
+      <link>https://maps.google.com/?q=Av.+Beta,+200</link>
+      
+      <lideranca>
+        <Pastor>Pr. Marcos Ferreira</Pastor>
+        <Contato_Pastor>marcos.ferreira@iadcamacari.org</Contato_Pastor>
+        <!-- Foto placeholder (serviço online que gera imagens) -->
+        <Foto_Pastor>https://via.placeholder.com/150/0077cc/ffffff?text=Pr.+Marcos</Foto_Pastor>
+
+        <!-- Apenas um líder de jovens nesta igreja -->
+        <Lider_Jovens>Ir. Lucas Mendonça</Lider_Jovens>
+        <Contato_Lider_Jovens>+55 71 91234-0010</Contato_Lider_Jovens>
+      </lideranca>
+    </igreja>
+
+    <!-- =================================================================
+         EXEMPLO 3: Igreja SEM liderança definida (em formação)
+         Neste caso, só aparecerão as informações básicas da igreja
+         ================================================================= -->
+    <igreja>
+      <nomeBotao>Igreja Nova Vida</nomeBotao>
+      <nome>Igreja Nova Vida - Bairro Gama</nome>
+      <imagem>assets/images/setor1-igreja3.jpg</imagem>
+      <endereco>Praça Gama, 45 - Gama</endereco>
+      <link>https://maps.google.com/?q=Praça+Gama,+45</link>
+      
+      <!-- Liderança vazia: não exibe seção de líderes -->
+      <lideranca>
+        <!-- vazio intencional -->
+      </lideranca>
+    </igreja>
+    
+  </igrejas>
+</setor>

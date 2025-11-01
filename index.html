@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site oficial da Assembleia de Deus em Camaçari-BA">
+  <title>Assembleia de Deus em Camaçari-BA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="menu-lateral">
+    <button class="menu-toggle" onclick="alternarMenu()">☰ Menu</button>
+    <nav class="menu-opcoes hidden">
+      <button onclick="carregarConteudo('home')">Início</button>
+      <button onclick="carregarConteudo('banda')">Agenda Banda</button>
+      <button onclick="carregarConteudo('orquestra')">Agenda Orquestra</button>
+      <div class="setores">
+        <p>Setores</p>
+        <button onclick="carregarConteudo('setor1')">Setor 1</button>
+        <button onclick="carregarConteudo('setor2')">Setor 2</button>
+        <button onclick="carregarConteudo('setor3')">Setor 3</button>
+        <button onclick="carregarConteudo('setor4')">Setor 4</button>
+        <button onclick="carregarConteudo('setor5')">Setor 5</button>
+        <button onclick="carregarConteudo('setor6')">Setor 6</button>
+        <button onclick="carregarConteudo('setor7')">Setor 7</button>
+        <button onclick="carregarConteudo('setor8')">Setor 8</button>
+        <button onclick="carregarConteudo('setor9')">Setor 9</button>
+        <button onclick="carregarConteudo('setor10')">Setor 10</button>
+        <button onclick="carregarConteudo('setor11')">Setor 11</button>
+        <button onclick="carregarConteudo('setor12')">Setor 12</button>
+        <button onclick="carregarConteudo('setor13')">Setor 13</button>
+      </div>
+    </nav>
+  </div>
+
+  <main class="conteudo">
+    <div id="conteudoPrincipal">
+      <img id="imagemTopo" src="assets/images/templo sede.jpg" alt="Imagem Principal">
+      <h1 id="textoPrincipal">Templo Sede — Camaçari, BA</h1>
+
+      <p>Bem-vindo ao site oficial do <strong>Templo Sede em Camaçari</strong>! Aqui você encontrará todas as informações sobre nossas atividades, eventos e estrutura.</p>
+
+      <h2>Nossa missão</h2>
+      <p>O Templo Sede é um espaço dedicado à fé, comunhão e crescimento espiritual. Nosso propósito é fortalecer os laços entre irmãos, promover ensinamentos bíblicos e servir à comunidade com amor e dedicação.</p>
+
+      <h2>Agenda da Banda e Orquestra</h2>
+      <p>A música é parte essencial da nossa adoração. Acompanhe a agenda da <strong>banda e orquestra</strong>, participe dos ensaios e venha viver momentos especiais de louvor e adoração.</p>
+
+      <h2>Setores e Igrejas</h2>
+      <p>Nosso templo está conectado a diversos <strong>setores e igrejas</strong>, cada um com sua identidade, compromisso e endereço. Explore nossa rede e encontre a igreja mais próxima de você.</p>
+
+      <h2>Conecte-se conosco</h2>
+      <p>Quer saber mais sobre nossas atividades ou entrar em contato com a liderança? Fique à vontade para explorar o site e acompanhar nossas novidades.</p>
+
+      <p><strong>Esperamos por você! �✨</strong></p>
+      <div id="extra" class="extra hidden"></div>
+    </div>
+  </main>
+  
+  <hr class="divisor-total">
+  
+  <footer class="rodape">
+    <p>Siga-nos: 
+      <a href="https://www.facebook.com/IADCAMACARI/" target="_blank">Facebook</a> | 
+      <a href="https://www.instagram.com/iadcamacari/" target="_blank">Instagram</a> | 
+      <a href="https://wa.me/" target="_blank">WhatsApp</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

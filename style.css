@@ -1,0 +1,268 @@
+/* ========================================
+   ESTILOS GERAIS
+   ======================================== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #dcdcdc;
+  color: white;
+}
+
+/* ========================================
+   MENU LATERAL
+   ======================================== */
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #333;
+  height: 100%;
+  width: 200px;
+  padding: 1rem;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.menu-lateral .menu-toggle {
+  background-color: #555;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.menu-lateral .menu-toggle:hover {
+  background-color: #666;
+}
+
+.menu-opcoes {
+  margin-top: 1rem;
+}
+
+.menu-opcoes button {
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 8px 0;
+  cursor: pointer;
+  width: 100%;
+  transition: color 0.2s;
+}
+
+.menu-opcoes button:hover {
+  color: lightblue;
+}
+
+.menu-opcoes.hidden {
+  display: none;
+}
+
+.setores {
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #555;
+}
+
+.setores p {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+   ======================================== */
+main.conteudo {
+  margin-left: 220px;
+  padding: 2rem;
+  padding-bottom: 5rem; /* Espaço para o rodapé */
+  background-color: #a9a9a9;
+  min-height: 100vh;
+}
+
+#conteudoPrincipal {
+  background-color: #666;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+#imagemTopo {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* ========================================
+   ÁREA DE CONTEÚDO DINÂMICO (EXTRA)
+   ======================================== */
+#extra {
+  margin-top: 1rem;
+  background-color: #444;
+  padding: 1rem;
+  display: none;
+  border-radius: 10px;
+}
+
+#extra.mostrar {
+  display: block;
+  animation: expandir 0.5s ease-in-out;
+}
+
+@keyframes expandir {
+  from { 
+    opacity: 0; 
+    transform: scaleY(0); 
+    transform-origin: top;
+  }
+  to { 
+    opacity: 1; 
+    transform: scaleY(1); 
+  }
+}
+
+/* ========================================
+   BOTÕES DE SETOR E IGREJA
+   ======================================== */
+button.setor-item {
+  background: #777;
+  color: white;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  margin: 0.3rem 0;
+  width: 100%;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  font-size: 0.95rem;
+}
+
+button.setor-item:hover {
+  background: #888;
+}
+
+button.setor-item:active {
+  background: #555;
+  transform: scale(0.97);
+}
+
+#voltarSetor {
+  background-color: #555;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+#voltarSetor:hover {
+  background-color: #666;
+}
+
+/* ========================================
+   EXIBIÇÃO DE LIDERANÇA
+   ======================================== */
+.lideranca {
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.lider-item {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #555;
+  border-radius: 5px;
+}
+
+.lider-item p {
+  margin: 5px 0;
+}
+
+.lider-item img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 6px;
+  border: 2px solid #888;
+}
+
+/* ========================================
+   RODAPÉ
+   ======================================== */
+hr.divisor-total {
+  position: fixed;
+  bottom: 2.5rem;
+  left: 0;
+  width: 100%;
+  border: none;
+  border-top: 1px solid #aaa;
+  margin: 0;
+  z-index: 999;
+}
+
+.rodape {
+  position: fixed;
+  bottom: 0;
+  left: 200px;
+  right: 0;
+  background-color: #333;
+  color: white;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  z-index: 999;
+}
+
+.rodape a {
+  color: lightblue;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.2s;
+}
+
+.rodape a:hover {
+  color: #87ceeb;
+  text-decoration: underline;
+}
+
+/* ========================================
+   RESPONSIVIDADE PARA MOBILE
+   ======================================== */
+@media (max-width: 768px) {
+  .menu-lateral {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding: 0.5rem;
+  }
+
+  main.conteudo {
+    margin-left: 0;
+    padding: 1rem;
+  }
+
+  .rodape {
+    left: 0;
+    font-size: 0.8rem;
+  }
+
+  hr.divisor-total {
+    bottom: 2rem;
+  }
+
+  #conteudoPrincipal {
+    padding: 1rem;
+  }
+
+  button.setor-item {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+}

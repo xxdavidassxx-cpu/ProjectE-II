@@ -1,0 +1,88 @@
+<!--
+  - Este arquivo descreve um setor e suas igrejas.
+  - Cada <igreja> deve ou pode conter:
+      * <imagem>   : referência à foto da IGREJA (caminho na pasta ou URL)
+      * <nomeBotao> e <nome> : textos para botão/listagem e título
+      * <endereco> : endereço local
+      * <link>     : link para mapa (Google Maps)
+      * <lideranca>: bloco com nomes, contatos e opcionalmente foto do pastor
+  - No bloco <lideranca> exemplos de tags:
+      <Pastor>Pr. Fulano</Pastor>
+      <Contato_Pastor>fulano@exemplo.com</Contato_Pastor>
+      <Foto_Pastor>https://.../foto.jpg</Foto_Pastor>
+      <Lider_Senhores>Ir. Nome</Lider_Senhores>
+      <Contato_Lider_Senhores>+55 71 ...</Contato_Lider_Senhores>
+  - O JS carrega <imagem> para mostrar a foto da igreja e procura por <Foto_Pastor> (ou variantes)
+    para exibir a foto do pastor junto ao nome.
+-->
+<setor>
+  <descricao>Setor 1: Bairros Alfa, Beta e Gama.</descricao>
+  <igrejas>
+    <igreja>
+      <nomeBotao>Igreja Central</nomeBotao>
+      <nome>Igreja Central - Templo Sede</nome>
+      <!-- Foto da igreja: pode ser arquivo local (assets/...) ou URL externa -->
+      <imagem>assets/images/setor1-igreja1.jpg</imagem>
+      <endereco>Rua Alfa, 100 - Centro</endereco>
+      <link>https://maps.google.com/?q=Rua+Alfa,+100</link>
+      <lideranca>
+        <!-- Nome do pastor -->
+        <Pastor>Pr. João da Silva</Pastor>
+        <!-- Contato do pastor (será convertido em mailto: ou tel: ou link) -->
+        <Contato_Pastor>joao.silva@iadcamacari.org</Contato_Pastor>
+        <!-- Foto do pastor (URL pública de exemplo) -->
+        <Foto_Pastor>https://scontent.fssa8-1.fna.fbcdn.net/v/t39.30808-6/500360622_1175095267977527_3390345297722986555_n.jpg?_nc_cat=101&amp;ccb=1-7&amp;_nc_sid=6ee11a&amp;_nc_eui2=AeFMmB7Tax2k0YsOYVEIwxwmw7lzZPW73fLDuXNk9bvd8jVz8NkyZtHGhK5PUTFtLFkr5XkzdS3rtjNDy7nV2ENo&amp;_nc_ohc=dDOU5KTNwpsQ7kNvwEAVpv3&amp;_nc_oc=AdnXU3smcZJ8EO9fn0U8HXF-Kn64dpc-ORcXyzE0uDLvGmiZOZI4u9dl84fRHbEOnfI&amp;_nc_zt=23&amp;_nc_ht=scontent.fssa8-1.fna&amp;_nc_gid=HoX74uhXuTEV_k5-UUc4Pw&amp;oh=00_AffyvID9kM2nSDzsolO1m9tIt5Htco0XKelHOhReXlTkiA&amp;oe=690B3863</Foto_Pastor>
+
+        <Lider_Senhores>Ir. Carlos Pereira</Lider_Senhores>
+        <Contato_Lider_Senhores>+55 71 91234-0001</Contato_Lider_Senhores>
+
+        <Lider_Senhoras>Sra. Maria Oliveira</Lider_Senhoras>
+        <Contato_Lider_Senhoras>+55 71 91234-0002</Contato_Lider_Senhoras>
+
+        <Lider_Jovens>Ir. Felipe Costa</Lider_Jovens>
+        <Contato_Lider_Jovens>https://wa.me/5517191234003</Contato_Lider_Jovens>
+
+        <Lider_Adolescentes>Ir. Ana Souza</Lider_Adolescentes>
+        <Contato_Lider_Adolescentes>+55 71 91234-0004</Contato_Lider_Adolescentes>
+
+        <Lider_Criancas>Ir. Paula Santos</Lider_Criancas>
+        <Contato_Lider_Criancas></Contato_Lider_Criancas>
+
+        <Lider_AcaoSocial>Coordenação Ação Social</Lider_AcaoSocial>
+        <Contato_Lider_AcaoSocial>acao.social@iadcamacari.org</Contato_Lider_AcaoSocial>
+
+        <Lider_Familia>Ir. Roberto Lima</Lider_Familia>
+        <Contato_Lider_Familia>+55 71 91234-0005</Contato_Lider_Familia>
+      </lideranca>
+    </igreja>
+
+    <!-- Exemplo adicional com foto do pastor via placeholder -->
+    <igreja>
+      <nomeBotao>Igreja Esperança</nomeBotao>
+      <nome>Igreja Esperança - Bairro Beta</nome>
+      <imagem>assets/images/setor1-igreja2.jpg</imagem>
+      <endereco>Av. Beta, 200 - Esperança</endereco>
+      <link>https://maps.google.com/?q=Av.+Beta,+200</link>
+      <lideranca>
+        <Pastor>Pr. Marcos Ferreira</Pastor>
+        <Contato_Pastor>marcos.ferreira@iadcamacari.org</Contato_Pastor>
+        <Foto_Pastor>https://via.placeholder.com/150/0077cc/ffffff?text=Pr.+Marcos</Foto_Pastor>
+
+        <Lider_Jovens>Ir. Lucas Mendonça</Lider_Jovens>
+        <Contato_Lider_Jovens>+55 71 91234-0010</Contato_Lider_Jovens>
+      </lideranca>
+    </igreja>
+
+    <!-- Igreja sem líderes definidos: o JS não exibirá seção de liderança -->
+    <igreja>
+      <nomeBotao>Igreja Nova Vida</nomeBotao>
+      <nome>Igreja Nova Vida - Bairro Gama</nome>
+      <imagem>assets/images/setor1-igreja3.jpg</imagem>
+      <endereco>Praça Gama, 45 - Gama</endereco>
+      <link>https://maps.google.com/?q=Praça+Gama,+45</link>
+      <lideranca>
+        <!-- vazio intencional -->
+      </lideranca>
+    </igreja>
+  </igrejas>
+</setor>
